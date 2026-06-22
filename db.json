@@ -1,0 +1,135 @@
+{
+  "users": [
+    {
+      "id": "admin-1",
+      "name": "Demo Admin",
+      "email": "admin@ecommerce.com",
+      "role": "admin",
+      "passwordHash": "240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9",
+      "createdAt": "2026-06-22T05:12:12.874Z"
+    },
+    {
+      "id": "user-1",
+      "name": "John Doe",
+      "email": "john@example.com",
+      "role": "user",
+      "passwordHash": "e606e38b0d8c19b24cf0ee3808183162ea7cd63ff7912dbb22b5e803286b4446",
+      "createdAt": "2026-06-22T05:12:12.875Z"
+    }
+  ],
+  "products": [
+    {
+      "id": "prod-1",
+      "name": "Quantum Noise-Canceling Headphones",
+      "description": "Experience premium, immersive audio with adaptive hybrid active noise-canceling technology, 40-hour battery life, and ultra-plush memory foam earcups.",
+      "price": 199.99,
+      "category": "Electronics",
+      "imageUrl": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&auto=format&fit=crop&q=80",
+      "stock": 12,
+      "featured": true
+    },
+    {
+      "id": "prod-2",
+      "name": "AeroFit Comfort Running Shoes",
+      "description": "Engineered with high-rebound cushioning and a breathable knit upper. Designed to maximize stride efficiency and provide all-day ankle support.",
+      "price": 89.5,
+      "category": "Sports & Fitness",
+      "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&auto=format&fit=crop&q=80",
+      "stock": 25,
+      "featured": true
+    },
+    {
+      "id": "prod-3",
+      "name": "Minimalist Double-Wall Water Bottle",
+      "description": "Vacuum-insulated double-wall stainless steel keeps your drinks ice-cold for 24 hours or steaming hot for 12. Leak-proof sports cap included.",
+      "price": 29,
+      "category": "Sports & Fitness",
+      "imageUrl": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=600&auto=format&fit=crop&q=80",
+      "stock": 40,
+      "featured": false
+    },
+    {
+      "id": "prod-4",
+      "name": "Modern Ergonomic Office Chair",
+      "description": "Premium mesh backing with full lumbar adjustment, 3D armrests, and dynamic tilt-lock to optimize postures and relieve back pain during long hours.",
+      "price": 249,
+      "category": "Home & Living",
+      "imageUrl": "https://images.unsplash.com/photo-1505797149-43b0069ec26b?w=600&auto=format&fit=crop&q=80",
+      "stock": 8,
+      "featured": true
+    },
+    {
+      "id": "prod-5",
+      "name": "Vintage Soft Washed Denim Jacket",
+      "description": "A timeless classic crafted from premium 100% organic cotton denim. Features a relaxed fit, custom metal buttons, and side welt pockets.",
+      "price": 79,
+      "category": "Apparel & Fashion",
+      "imageUrl": "https://images.unsplash.com/photo-1576995853123-5a10305d93c0?w=600&auto=format&fit=crop&q=80",
+      "stock": 15,
+      "featured": true
+    },
+    {
+      "id": "prod-6",
+      "name": "Smart Ambient LED Table Lamp",
+      "description": "Sleek magnetic levitation design with 16 million colors, seamless app pairing, schedule settings, and a built-in 10W wireless fast-charging dock.",
+      "price": 45,
+      "category": "Home & Living",
+      "imageUrl": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=600&auto=format&fit=crop&q=80",
+      "stock": 18,
+      "featured": false
+    },
+    {
+      "id": "prod-7",
+      "name": "NeoCharger 3-in-1 Wireless Dock",
+      "description": "Declutter your nightstand. Charge your phone, smart watch, and wireless earbuds concurrently with intelligent power sharing and overcharge protection.",
+      "price": 59.99,
+      "category": "Electronics",
+      "imageUrl": "https://images.unsplash.com/photo-1622445262465-2481c4574875?w=600&auto=format&fit=crop&q=80",
+      "stock": 30,
+      "featured": false
+    },
+    {
+      "id": "prod-8",
+      "name": "EcoCotton Everyday Canvas Tote",
+      "description": "Extra sturdy 16oz cotton duck canvas with double-stitched reinforced handles and interior zipper pockets. Perfect for groceries, gym, or commuting.",
+      "price": 24.5,
+      "category": "Apparel & Fashion",
+      "imageUrl": "https://images.unsplash.com/photo-1544816155-12df9643f363?w=600&auto=format&fit=crop&q=80",
+      "stock": 50,
+      "featured": false
+    }
+  ],
+  "orders": [
+    {
+      "id": "ord-test-1",
+      "userId": "user-1",
+      "userName": "John Doe",
+      "userEmail": "john@example.com",
+      "items": [
+        {
+          "id": "prod-1",
+          "name": "Quantum Noise-Canceling Headphones",
+          "price": 199.99,
+          "quantity": 1
+        },
+        {
+          "id": "prod-3",
+          "name": "Minimalist Double-Wall Water Bottle",
+          "price": 29,
+          "quantity": 2
+        }
+      ],
+      "totalAmount": 257.99,
+      "shippingDetails": {
+        "fullName": "John Doe",
+        "addressLine": "123 Tech Square, Apt 4B",
+        "city": "San Francisco",
+        "state": "CA",
+        "zipCode": "94107",
+        "phone": "555-0199"
+      },
+      "status": "Processing",
+      "createdAt": "2026-06-22T02:12:12.875Z"
+    }
+  ]
+}
